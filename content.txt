@@ -1,1 +1,3 @@
 this is the first statement in the text file
+        today is thursday
+this is the first statement
